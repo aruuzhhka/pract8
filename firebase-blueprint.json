@@ -1,0 +1,52 @@
+{
+  "entities": {
+    "Task": {
+      "collection": "tasks",
+      "fields": {
+        "id": { "type": "string" },
+        "code": { "type": "string" },
+        "title": { "type": "string" },
+        "topic": { "type": "string" },
+        "maxScore": { "type": "number" },
+        "criteria": { "type": "array" }
+      }
+    },
+    "Response": {
+      "collection": "responses",
+      "fields": {
+        "response_id": { "type": "string" },
+        "participant_code": { "type": "string" },
+        "task_id": { "type": "string" },
+        "task_code": { "type": "string" },
+        "answer_text": { "type": "string" },
+        "timestamp": { "type": "string" },
+        "test_score": { "type": "number" },
+        "test_total": { "type": "number" }
+      }
+    },
+    "AiFeedback": {
+      "collection": "ai_feedback",
+      "fields": {
+        "response_id": { "type": "string" },
+        "strengths": { "type": "array" },
+        "errors": { "type": "array" },
+        "recommendation": { "type": "string" },
+        "suggested_score": { "type": "number" },
+        "needs_review": { "type": "boolean" },
+        "model_name": { "type": "string" },
+        "prompt_version": { "type": "string" }
+      }
+    },
+    "TeacherReview": {
+      "collection": "teacher_reviews",
+      "fields": {
+        "response_id": { "type": "string" },
+        "teacher_score": { "type": "number" },
+        "teacher_comment": { "type": "string" },
+        "diff_reason": { "type": "string" },
+        "status": { "type": "string" },
+        "reviewed_at": { "type": "string" }
+      }
+    }
+  }
+}

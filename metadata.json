@@ -1,0 +1,6 @@
+{
+  "name": "Алгоритмдік ойлауды дамыту жүйесі",
+  "description": "Мектепте информатиканы оқытуда алгоритмдік ойлауды дамытуға арналған бұлттық веб-қосымша және педагогикалық зерттеу платформасы",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
